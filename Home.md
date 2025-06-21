@@ -6,12 +6,12 @@ This wiki documents each step of building the **Dynamic Resume Builder** using F
 
 ## 🚀 Documentation Steps
 
-1. [Step 01 – Managing Resume Sections](Step01_Managing_Sections)
-2. [Step 02 – Managing Paragraphs](Step02_Managing_Paragraphs)
-3. [Step 03 – Managing Fields](Step03_Managing_Fields)
-4. [Step 04 – Multilingual Support](Step04_Multilingual_Support)
-5. [Step 05 – Auto Translation](Step05_Auto_Translation)
-6. [Step 06 – PostgreSQL and Env Setup](Step06_PostgreSQL_and_Env)
+1. [Step 01 – Managing Resume Sections](Step01)
+2. [Step 02 – Managing Paragraphs](Step02)
+3. [Step 03 – Managing Fields](Step03)
+4. [Step 04 – Multilingual Support](Step04)
+5. [Step 05 – Auto Translation](Step05)
+6. [Step 06 – PostgreSQL and Env Setup](Step06)
 
 ---
 
