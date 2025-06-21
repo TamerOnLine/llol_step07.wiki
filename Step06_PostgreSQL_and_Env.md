@@ -93,5 +93,5 @@ createdb lebenslauf
 
 ---
 
-## ⏭️ [Next Step → Step 07 – Public Resume Display](step07)
+## ⏭️ [Next Step → Step 07 – Public Resume Display](Step07_i18n_Fields_&_Resume_Control)
 
