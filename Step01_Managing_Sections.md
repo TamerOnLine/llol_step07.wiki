@@ -116,10 +116,12 @@ def delete_section(section_id):
 
 ---
 
-⬅️ [← Back to Home](/Home)
+⬅️ [← Back to Home][homeLink]
 
 ---
 
 ## ⏭️ Next Step: [Step02 – Managing Paragraphs](Step02_Managing_Paragraphs)
 
 ---
+
+[homeLink]: /https://github.com/TamerOnLine/llol_step07/wiki
