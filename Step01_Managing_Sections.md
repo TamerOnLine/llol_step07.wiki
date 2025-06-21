@@ -116,7 +116,10 @@ def delete_section(section_id):
 
 ---
 
+⬅️ [← Back to Home](/Home)
+
+---
+
 ## ⏭️ Next Step: [Step02 – Managing Paragraphs](Step02_Managing_Paragraphs)
 
-
-
+---
