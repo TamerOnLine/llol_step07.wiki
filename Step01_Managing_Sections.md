@@ -116,4 +116,4 @@ def delete_section(section_id):
 
 ---
 
-## ⏭️ Next Step: [Step02 – Managing Paragraphs](Step02)
+## ⏭️ Next Step: [Step02 – Managing Paragraphs](Step02_Managing_Paragraphs)

@@ -113,5 +113,9 @@ def delete_paragraph(paragraph_id):
 - Dynamic list, add/edit/delete functionality
 
 ---
+⬅️ [← Back to Step 01 – Managing Sections](Step01_Managing_Sections)
 
-## ⏭️ Next Step: [Step03 – Managing Fields](Step03)
+---
+
+➡️ [Next Step → Step 02 – Managing Paragraphs](Step02_Managing_Paragraphs)
+
