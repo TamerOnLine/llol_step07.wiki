@@ -1,4 +1,4 @@
-# ✅ Step04 – Adding Multilingual Support (i18n)
+# ✅ Step04
 
 ## 🎯 Objective
 

@@ -1,4 +1,4 @@
-# ✅ Step02 – Managing Paragraphs Within Sections
+# ✅ Step02
 
 ## 🎯 Objective
 

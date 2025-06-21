@@ -1,4 +1,4 @@
-# ✅ Step03 – Managing Fields Within Paragraphs
+# ✅ Step03
 
 ## 🎯 Objective
 

@@ -1,4 +1,4 @@
-# ✅ Step06 – PostgreSQL and .env Setup
+# ✅ Step06
 
 ## 🎯 Objective
 

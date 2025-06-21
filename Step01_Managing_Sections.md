@@ -1,4 +1,4 @@
-# ✅ Step01 – Managing Resume Sections
+# ✅ Step01
 
 ## 🎯 Objective
 

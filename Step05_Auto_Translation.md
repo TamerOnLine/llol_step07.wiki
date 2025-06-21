@@ -1,4 +1,4 @@
-# ✅ Step05 – Auto Translation with Deep Translator
+# ✅ Step05
 
 ## 🎯 Objective
 
