@@ -1,5 +1,5 @@
 
-# 🧩 Step07 – Field Management & Multilingual Resume Content
+# 🧩 Step07 – i18n Fields & Resume Control
 
 Welcome to **Step 07** of the `llol_step07` dynamic resume builder.  
 This step introduces deep control over **resume fields** and enables **language-aware content editing** with powerful UI tools and database enhancements.
