@@ -106,4 +106,11 @@ def homepage():
 
 ---
 
-## ⏭️ Next Step: [Step05 – Auto Translation with Deep Translator](Step05)
+⬅️ [← Back to Step 03 – Managing Fields](Step03)
+
+---
+
+## ⏭️ [Next Step → Step 05 – Auto Translation with Deep Translator](Step05)
+
+[step03]: Step03
+[step05]: Step05

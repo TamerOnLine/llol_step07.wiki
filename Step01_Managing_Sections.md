@@ -117,3 +117,6 @@ def delete_section(section_id):
 ---
 
 ## ⏭️ Next Step: [Step02 – Managing Paragraphs](Step02_Managing_Paragraphs)
+
+[step02]: Step02
+
