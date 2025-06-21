@@ -116,7 +116,7 @@ def delete_section(section_id):
 
 ---
 
-⬅️ [← Back to Home][Home]
+⬅️ [← Back to Home](Home)
 
 ---
 
