@@ -116,7 +116,7 @@ def delete_section(section_id):
 
 ---
 
-⬅️ [← Back to Home][homeLink]
+⬅️ [← Back to Home][Home]
 
 ---
 
@@ -124,4 +124,3 @@ def delete_section(section_id):
 
 ---
 
-[homeLink]: /https://github.com/TamerOnLine/llol_step07/wiki
