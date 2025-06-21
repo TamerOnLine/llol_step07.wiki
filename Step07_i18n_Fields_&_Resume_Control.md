@@ -88,8 +88,8 @@ with force_locale(get_locale()):
 
 ---
 
-⬅️ [← Back to Step 06 – Auto Translation with Deep Translator](Step06_Auto_Translation)
+⬅️ [← Back to Step 06 – Auto Translation with Deep Translator](Step06_PostgreSQL_and_Env)
 
 ---
 
-## ⏭️ [Next Step → Step 08 – Public Resume Display](step08)
+➡️ Next Step 08 – Public Resume Display
