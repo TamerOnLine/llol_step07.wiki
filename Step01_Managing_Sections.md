@@ -32,3 +32,9 @@ class ResumeSection(db.Model):
 ```
 
 ## ✅ Status: Done
+
+---
+
+- [Step 02 – Managing Paragraphs](Step02_Managing_Paragraphs)
+
+---
