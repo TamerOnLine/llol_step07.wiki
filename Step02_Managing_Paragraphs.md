@@ -114,13 +114,12 @@ def delete_paragraph(paragraph_id):
 
 ---
 
-⬅️ [← Back to Step 01 – Managing Sections](Step01)
+⬅️ [← Back to Step 01 – Managing Sections](Step01_Managing_Sections)
 
 ---
 
-## ⏭️ [Next Step → Step 03 – Managing Fields](Step03)
+## ⏭️ [Next Step → Step 03 – Managing Fields](Step03_Managing_Fields)
 
-[step01]: Step01
-[step03]: Step03
+
 
 

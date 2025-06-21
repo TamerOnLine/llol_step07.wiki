@@ -89,11 +89,9 @@ createdb lebenslauf
 
 ---
 
-⬅️ [← Back to Step 05 – Auto Translation with Deep Translator](Step05)
+⬅️ [← Back to Step 05 – Auto Translation with Deep Translator](Step05_Auto_Translation)
 
 ---
 
 ## ⏭️ [Next Step → Step 07 – Public Resume Display](step07)
 
-[step05]: Step05
-[step07]: Step07

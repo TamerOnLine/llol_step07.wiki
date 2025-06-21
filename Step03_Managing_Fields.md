@@ -137,11 +137,10 @@ def delete_field(field_id):
 
 ---
 
-⬅️ [← Back to Step 02 – Managing Paragraphs](Step02)
+⬅️ [← Back to Step 02 – Managing Paragraphs](Step02_Managing_Paragraphs)
 
 ---
 
-## ⏭️ [Next Step → Step 04 – Adding Multilingual Support](Step04)
+## ⏭️ [Next Step → Step 04 – Adding Multilingual Support](Step04_Multilingual_Support)
 
-[step02]: Step02
-[step04]: Step04
+

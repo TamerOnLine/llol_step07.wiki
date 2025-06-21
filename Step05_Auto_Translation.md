@@ -91,11 +91,9 @@ translate_all_languages("Work Experience")
 
 ---
 
-⬅️ [← Back to Step 04 – Adding Multilingual Support](Step04)
+⬅️ [← Back to Step 04 – Adding Multilingual Support](Step04_Multilingual_Support)
 
 ---
 
-## ⏭️ [Next Step → Step 06 – PostgreSQL and .env Setup](Step06)
+## ⏭️ [Next Step → Step 06 – PostgreSQL and .env Setup](Step06_PostgreSQL_and_Env)
 
-[step04]: Step04
-[step06]: Step06
